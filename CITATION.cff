@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this independent investigation or its analysis, please cite it."
+title: "Independent Investigation of TESS Candidate TIC 65344135.01"
+type: software
+authors:
+  - name: "maxthegreat2023"
+version: 0.1.0
+date-released: 2026-12-04
+url: "https://github.com/maxthegreat2023/TIC-65344135.01"
+abstract: >
+  Independent analysis of TESS candidate TIC 65344135.01,
+  including transit modeling, host-star localization, dilution
+  analysis, uncertainty estimation, and evaluation of alternative
+  astrophysical explanations. This work is ongoing and does not
+  claim confirmation of the candidate.
