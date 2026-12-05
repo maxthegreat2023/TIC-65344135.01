@@ -45,22 +45,31 @@ identical behavior on every future Python installation.
 
 ## 3. Environment setup
 
+The tested package versions are recorded in the repository's
+`requirements.txt` file.
+
 Create and activate a virtual environment:
 
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install --upgrade pip
 
-Install the principal dependencies:
+Install the pinned dependencies:
 
-python -m pip install numpy==2.5.4 scipy==1.18.1 astropy==8.0.3 astroquery==0.4.11 batman-package==2.5.3
+    python -m pip install -r requirements.txt
 
-The broader analysis environment also included pandas, Matplotlib,
-Lightkurve, emcee, and scikit-learn.
+The tested Python version was 3.13.5. Using the same Python version
+and pinned package versions is recommended when reproducing the
+analysis.
 
-To preserve the exact environment of a working installation:
+To preserve a snapshot of the complete installed environment,
+including additional packages:
 
-python -m pip freeze > environment_snapshot.txt
+    python -m pip freeze > environment_snapshot.txt
+
+The requirements file records the principal tested dependencies.
+It does not guarantee identical results across different operating
+systems, data versions, or numerical-library configurations.
 
 ## 4. Input data requirements
 
