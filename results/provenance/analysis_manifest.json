@@ -3,7 +3,7 @@
   "project": "Independent analysis of TESS candidate TIC 65344135.01",
   "target": "TIC 65344135.01",
   "nearby_companion": "TIC 65344134",
-  "generated_utc": "2026-12-07T00:47:31.722679+00:00",
+  "generated_utc": "2026-12-07T02:13:34.254402+00:00",
   "repository_root": ".",
   "scientific_status": {
     "signal": "Recurring transit-like signal under investigation.",
@@ -16,7 +16,9 @@
     "script_path_verified": "The script and its documented input or output path are visible in the repository code.",
     "input_pattern_verified": "The script contains the stated input path or file-selection pattern.",
     "external_dependency_verified": "The script explicitly executes an external file.",
-    "not_verified": "The artifact exists, but its exact generating script and input chain have not been established."
+    "script_output_path_confirmed": "The historical script contains the output path for the original artifact.",
+    "interactive_query_recovered": "Shell history preserves the interactive query and output operation, but no standalone generating script was identified.",
+    "not_identified": "The original artifact is preserved, but its generating operation has not been identified."
   },
   "tess_inputs": [
     {
@@ -260,9 +262,16 @@
       "format": "CSV",
       "data_rows": 4,
       "description": "Cleaned difference-image centroid and flux-deficit measurements.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/CLEAN_DIFFERENCE/clean_difference_results.csv",
+      "original_source_size_bytes": 1061,
+      "original_source_sha256": "63d19a2726666c1840e73cfde3508c0c18f187dfdb33069677b9bf87524b0f29",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_clean_difference.py",
+      "generator_script_sha256": "7c2992c07c9697d22ebadffe1ed2ea97581046d0656c86ac1e2c7c6099e8d4c6",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/consistent_event_depths.csv",
@@ -271,9 +280,16 @@
       "format": "CSV",
       "data_rows": 16,
       "description": "Event-depth measurements comparing SAP and PDCSAP products.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/DEPTH_AUDIT/consistent_event_depths.csv",
+      "original_source_size_bytes": 2883,
+      "original_source_sha256": "96a86892c8da04bd98b8d0bc021cfbee7615a836999841c369e4a697cdb1a55e",
+      "artifact_identity_status": "parsed_data_equivalent_not_byte_identical",
+      "generating_script": "/home/maxthegreat2023/tic65344134_consistent_depth_audit.py",
+      "generator_script_sha256": "3e4780062ee3894df2a0c002dcaf52833e6330b9ecb48f9a90ea9e0fe48f9993",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": "Parsed table values and structure were independently compared and found identical. Original uses CRLF line endings; repository copy uses LF."
     },
     {
       "path": "results/tables/event_measurements.csv",
@@ -282,9 +298,16 @@
       "format": "CSV",
       "data_rows": 4,
       "description": "Transit-window and baseline measurements for individual events.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/EVENT_MEASUREMENTS/event_measurements.csv",
+      "original_source_size_bytes": 629,
+      "original_source_sha256": "e143154f04c56bdb372d255ec8c04c903787e0954d98cf4b079b7a9c52743848",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_measure_events.py",
+      "generator_script_sha256": "11c315059ab3589c66e5fab968676864ec05585c1d265af9d1f2b3b2db61bb59",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/gaia_dr3_spectroscopy.csv",
@@ -293,9 +316,16 @@
       "format": "CSV",
       "data_rows": 2,
       "description": "Gaia DR3 spectroscopy and radial-velocity catalog measurements.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/SPECTROSCOPY_AUDIT/gaia_dr3_spectroscopy.csv",
+      "original_source_size_bytes": 688,
+      "original_source_sha256": "d6456ad257a78a8aa45689487491d12fbaf2d1697df590f2df31ae1a870a0940",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_gaia_spectroscopy.py",
+      "generator_script_sha256": "a7dcb18ac7230d0dbb77803168d14b45d7d1ef47c4e52bf57f6063bb1922e7b5",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/gaia_radius_inputs.csv",
@@ -303,10 +333,17 @@
       "sha256": "da04a07215b1c6286e643ae845d72feb81c1c503decd4f2a279a43a05412731d",
       "format": "CSV",
       "data_rows": 2,
-      "description": "Gaia DR3 stellar parameters used in radius and host-star characterization.",
+      "description": "Gaia DR3 astrometric and stellar-radius inputs for the two nearby sources.",
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/GAIA_RADIUS_CROSSCHECK/gaia_radius_inputs.csv",
+      "original_source_size_bytes": 943,
+      "original_source_sha256": "da04a07215b1c6286e643ae845d72feb81c1c503decd4f2a279a43a05412731d",
+      "artifact_identity_status": "exact_sha256_match_to_original",
       "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "generator_script_sha256": null,
+      "generator_file_status": "not_applicable",
+      "generation_status": "interactive_query_recovered",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": "Shell history preserves the Gaia DR3 TAP query joining gaiadr3.gaia_source and gaiadr3.astrophysical_parameters on source_id, and the Astropy Table.write CSV output operation. No standalone generating script was identified."
     },
     {
       "path": "results/tables/independent_event_fits.csv",
@@ -315,9 +352,16 @@
       "format": "CSV",
       "data_rows": 4,
       "description": "Individual event-fit parameter summaries.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/INDEPENDENT_EVENT_FITS/independent_event_fits.csv",
+      "original_source_size_bytes": 1106,
+      "original_source_sha256": "f00639fcfcdd1185384d9745aa2ab36ca8e22fb4a02e2659af00f0c2a0dc35e1",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_independent_event_fits.py",
+      "generator_script_sha256": "cb929d4d60852d486c890ed209bee047891f81a3fa870a0c942d6c1bde7da60d",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/local_centroid_results.csv",
@@ -326,9 +370,16 @@
       "format": "CSV",
       "data_rows": 4,
       "description": "Local pixel-centroid measurements for individual events.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/LOCAL_CENTROIDS/local_centroid_results.csv",
+      "original_source_size_bytes": 1202,
+      "original_source_sha256": "356d74e46e74458c8f732038a7d4c2b63d413dd5e4c371a1834989f2337b8d2b",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_local_centroids.py",
+      "generator_script_sha256": "8daf990a444f312c3e349b526da4b6f4caee11d38c669728266d6e44a7e12bd7",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/prf_block_bootstrap_results.csv",
@@ -337,9 +388,16 @@
       "format": "CSV",
       "data_rows": 12,
       "description": "Block-bootstrap results for PRF target-versus-neighbor comparisons.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/PRF_EVENT_TEST/BLOCK_BOOTSTRAP/block_bootstrap_results.csv",
+      "original_source_size_bytes": 1415,
+      "original_source_sha256": "694ffaf74ed8e5a6660f5d99a82ac63c5ee2addd57cb78c4af5cc174a487deb0",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_prf_block_bootstrap.py",
+      "generator_script_sha256": "c945d73bcdc8b013bcd133faa131a0986e6786a04596dda3f4a59f8663d0fab5",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/prf_hypothesis_comparison.csv",
@@ -348,9 +406,16 @@
       "format": "CSV",
       "data_rows": 4,
       "description": "PRF model comparison for target and neighboring-source hypotheses.",
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/PRF_EVENT_TEST/prf_hypothesis_comparison.csv",
+      "original_source_size_bytes": 703,
+      "original_source_sha256": "f4c6a79ae5ea0c37fcff71519c9bb65e4cd6fd4ce17c76ede6e282eafabc9d21",
+      "artifact_identity_status": "exact_sha256_match_to_original",
       "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "generator_script_sha256": null,
+      "generator_file_status": "not_applicable",
+      "generation_status": "not_identified",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": "The original table is preserved and its contents are inventoried. Inspected PRF scripts and shell-history references did not establish its generating operation."
     },
     {
       "path": "results/tables/refitted_event_parameters.csv",
@@ -359,9 +424,16 @@
       "format": "CSV",
       "data_rows": 4,
       "description": "Refitted event centers, depths, durations, and timing residuals.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/EPHEMERIS_STACK/refitted_event_parameters.csv",
+      "original_source_size_bytes": 884,
+      "original_source_sha256": "47b86bdf7b3584187eaa8a08a2ef24c2b2a602e75200f538d02f217d7a6496a0",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_refined_ephemeris_stack.py",
+      "generator_script_sha256": "8138d8e5bffc73d5346707e7f77433cac68dd77aef10d85b7509990a60d23da6",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/sap_event_fits.csv",
@@ -370,9 +442,16 @@
       "format": "CSV",
       "data_rows": 4,
       "description": "Individual SAP event-fit summaries.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/SAP_EVENT_FITS/sap_event_fits.csv",
+      "original_source_size_bytes": 741,
+      "original_source_sha256": "7c247efc87670f177af1e957962e5234507828c37fb2980e22e34bde39d10ffd",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_sap_event_fits.py",
+      "generator_script_sha256": "441195cb4ada836bf1a068dd7856ebc6cda6f67ab6dfdc08d65ee33cefadac61",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "results/tables/two_star_bootstrap_results.csv",
@@ -381,9 +460,16 @@
       "format": "CSV",
       "data_rows": 12,
       "description": "Two-source PRF bootstrap comparison results.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/PRF_EVENT_TEST/TWO_STAR_FIT/two_star_bootstrap_results.csv",
+      "original_source_size_bytes": 2179,
+      "original_source_sha256": "f0328469429765f4919d2ea8cfc97aaaca9cc646dcab9b422a39b005ffe4814d",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_two_star_fit.py",
+      "generator_script_sha256": "46cdcfbc0c384560a8290cb26f9c0b979a2bac9d03f6978566aa027fdbc4f57c",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "figures/host_localization/prf_all_events_comparison.png",
@@ -393,9 +479,16 @@
       "width_pixels": 3060,
       "height_pixels": 2340,
       "description": "PRF-based host-localization comparison across the analyzed events.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/PRF_EVENT_TEST/prf_visual_comparison/all_events_comparison.png",
+      "original_source_size_bytes": 317733,
+      "original_source_sha256": "280df3936e71cadda5c2ef0060879e7db3016137c6705be709ae03034c8fad51",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_prf_visual_comparison.py",
+      "generator_script_sha256": "949b0ca1d9e6ee255f074783050590bf7924f3d5817df3cecc89ef76e12f9bc4",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "figures/spatial_evolution/amplitude_evolution.png",
@@ -405,9 +498,16 @@
       "width_pixels": 1980,
       "height_pixels": 2340,
       "description": "Spatial evolution of fitted event amplitudes.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/PRF_EVENT_TEST/SPATIAL_EVOLUTION/amplitude_evolution.png",
+      "original_source_size_bytes": 293108,
+      "original_source_sha256": "760c578850d8cee476226a6ade075faeaf4d98f1505c8207366a210eff4a7192",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_event_spatial_evolution.py",
+      "generator_script_sha256": "4b8b53be6dd21861963a6dea5765feab3337bcbbb4e3bfaf883b9a705d9a2305",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     },
     {
       "path": "figures/spatial_evolution/event_flux_diagnostics.png",
@@ -417,14 +517,23 @@
       "width_pixels": 2160,
       "height_pixels": 2520,
       "description": "Flux diagnostics across the analyzed events.",
-      "generating_script": null,
-      "generation_status": "not_verified",
-      "input_linkage": "Exact input-to-artifact relationship has not been verified."
+      "original_source_path": "/home/maxthegreat2023/TIC65344134_INVESTIGATION/PRF_EVENT_TEST/SPATIAL_EVOLUTION/event_flux_diagnostics.png",
+      "original_source_size_bytes": 203241,
+      "original_source_sha256": "5fd6dbf8864b4492deb843f7542a9d92b9b7401d0c82cf25448e6ab37437b918",
+      "artifact_identity_status": "exact_sha256_match_to_original",
+      "generating_script": "/home/maxthegreat2023/tic65344134_event_flux_diagnostics.py",
+      "generator_script_sha256": "e559faa652affa46c3dd34539bbee4612c0b576de014790e71c7d62f0991770c",
+      "generator_file_status": "present",
+      "generation_status": "script_output_path_confirmed",
+      "input_linkage_status": "not_fully_verified",
+      "provenance_notes": ""
     }
   ],
   "limitations": [
     "The local FITS inventory does not establish the exact input-to-output lineage of every historical research table or figure.",
-    "Several table and figure generating scripts are not preserved in the repository.",
+    "Historical generating scripts are external to the repository; their paths and hashes are recorded where identified.",
+    "The generating operation for prf_hypothesis_comparison.csv remains unidentified.",
+    "The Gaia radius-input table was produced by an interactive query recovered from shell history, not a preserved standalone script.",
     "The Gaia query script writes its CSV output outside this repository.",
     "The limb-darkening script executes an external home-directory script.",
     "The joint BATMAN, bootstrap, and SAP scripts print results rather than saving their results directly to the listed repository tables.",
